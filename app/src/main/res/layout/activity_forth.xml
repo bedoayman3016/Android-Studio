@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <!-- Back button -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_green_rounded"
+                android:padding="10dp"
+                android:src="@drawable/ic_arrow_left"
+                android:tint="#FFFFFF"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Followers (4K)"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#111111"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- ================= FOLLOWERS LIST ================= -->
+
+        <!-- Shah Rukh Khan -->
+        <include layout="@layout/item_follower"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Robert Downey Jr. -->
+        <include layout="@layout/item_follower_following"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Tom Cruise -->
+        <include layout="@layout/item_follower"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Elezabeth -->
+        <include layout="@layout/item_follower"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Kate Winslet -->
+        <include layout="@layout/item_follower"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Saoirse Hopper -->
+        <include layout="@layout/item_follower_following"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Melina Charlton -->
+        <include layout="@layout/item_follower_following"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Extra space at bottom -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+
+    </LinearLayout>
+</ScrollView>
