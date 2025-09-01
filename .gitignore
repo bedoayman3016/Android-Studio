@@ -1,15 +1,42 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# ========================
+# Android / Gradle
+# ========================
+*.apk
+*.ap_
+*.aab
+
+# Gradle caches
+.gradle/
+*/build/
+build/
+
+# Local SDK settings
 local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.kotlin/
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+output.json
+
+# Logs
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# ========================
+# Misc / OS
+# ========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IntelliJ project files
+*.ipr
+*.iws
+out/
